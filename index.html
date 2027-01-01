@@ -1120,7 +1120,7 @@
       const lang = r.language || 'Code';
       const dotColor = langColors[lang] || langColors.default;
       const icon = icons[lang] || icons.default;
-      const desc = r.description || 'A GitHub repository by Vasram Vislavath.';
+      const desc = r.description || 'A Project by Vasram Vislavath.';
       return `
         <div class="project-card reveal">
           <div class="project-icon">${icon}</div>
@@ -1131,7 +1131,7 @@
             <span class="project-stars">★ ${r.stargazers_count}</span>
           </div>
           <a href="${r.name.toLowerCase() === 'ai-job-scam-detector' ? 'https://ai-job-scam-detector-dcnfxc4cthhn3m7pvdepb8.streamlit.app/' : r.html_url}" target="_blank" class="project-link">
-  ${r.name.toLowerCase() === 'ai-job-scam-detector' ? 'Live Demo' : 'View on GitHub'} →
+  ${r.name.toLowerCase() === 'ai-job-scam-detector' ? 'Live Page' : 'View on GitHub'} →
 </a>
         </div>`;
     }).join('');
